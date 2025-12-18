@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+cohere
+chromadb
+pypdf
+langchain-text-splitters
+python-dotenv
+streamlit
+requests
+pydantic
