@@ -4,9 +4,10 @@
 # Autor: Romero Martín Alejandro - 41815210
 
 # Para ejecutar, primero se debe ejeutar en el CMD: 'python -m venv venv' para crear el entorno virtual
+# Luego activar el entorno virtual con: 'call venv\Scripts\activate.bat'
 # Seguido de crear el archivo .env con la API Key de Cohere
 # Luego asegurarse de instalar las dependencias con: 'pip install -r requirements.txt'
-# Hay que abrir 2 CMD, en el primero poner: 'uvicorn app.main:app --reload'
+# Hay que abrir 2 CMD, en el primero poner: 'python -m uvicorn app.main:app --reload'
 # En el segundo poner: 'streamlit run frontend_streamlit.py'
 # Una vez abierto el navegador, se puede interactuar con la IA.  :)
 

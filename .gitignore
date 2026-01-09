@@ -4,3 +4,6 @@ venv/
 pdf_tracking.json
 logs.txt
 chroma_rag_db
+.vscode/ 
+*.zip
+*.rar
